@@ -1,7 +1,7 @@
 # OEIS.R
 
 ![OEIS.R hexagon
-sticker](https://raw.githubusercontent.com/EnriquePH/OEIS.R/master/sticker/OEIS.R-sticker.png)
+sticker](https://raw.githubusercontent.com/MathOpenTools/OEIS.R/main/sticker/OEIS.R-sticker.png)
 
 **Access sequences from the [On-Line Encyclopedia of Integer Sequences
 (OEIS)](https://oeis.org/) directly from R**
@@ -14,14 +14,14 @@ way, making it easy to visualize, analyze, and use in mathematical
 hypotheses or contributions to OEIS.
 
 Full documentation and function reference:
-<https://enriqueph.github.io/OEIS.R/>
+<https://mathopentools.github.io/OEIS.R/>
 
 ## Installation
 
 ``` r
 
 # install.packages("devtools")  # if you don't have it
-devtools::install_github("EnriquePH/OEIS.R")
+devtools::install_github("MathOpenTools/OEIS.R")
 ```
 
 ## Quick Start
@@ -57,7 +57,7 @@ OEIS_ggplot(x) +
 ```
 
 ![Plot of OEIS sequence A001615, the Dedekind psi
-function](https://raw.githubusercontent.com/EnriquePH/OEIS.R/master/img/A001615.png)
+function](https://raw.githubusercontent.com/MathOpenTools/OEIS.R/main/img/A001615.png)
 
 Plot of OEIS sequence A001615, the Dedekind psi function
 
@@ -91,11 +91,11 @@ citation("OEIS.R")
 ```
 
 (GitHub’s “Cite this repository” button on this repo’s page uses
-[`CITATION.cff`](https://enriqueph.github.io/OEIS.R/CITATION.cff) and
-gives the same citation in APA/BibTeX.)
+[`CITATION.cff`](https://mathopentools.github.io/OEIS.R/CITATION.cff)
+and gives the same citation in APA/BibTeX.)
 
 To cite an individual OEIS sequence you’ve fetched (e.g. in a paper),
-use [`OEIS_bibtex()`](https://github.com/EnriquePH/OEIS.R) instead:
+use [`OEIS_bibtex()`](https://github.com/MathOpenTools/OEIS.R) instead:
 
 ``` r
 
@@ -106,7 +106,7 @@ print(OEIS_bibtex(x), style = "Bibtex")
 ## Contributing
 
 Contributions are welcome! See
-[CONTRIBUTING.md](https://enriqueph.github.io/OEIS.R/CONTRIBUTING.md)
+[CONTRIBUTING.md](https://mathopentools.github.io/OEIS.R/CONTRIBUTING.md)
 for how to set up a development environment, run the test suite, and
 submit pull requests.
 
@@ -119,7 +119,7 @@ Enrique Pérez Herrero
 
 **Built with [RStudio](https://posit.co/download/rstudio-desktop/)** •
 Licensed under the [MIT
-License](https://enriqueph.github.io/OEIS.R/LICENSE.md)
+License](https://mathopentools.github.io/OEIS.R/LICENSE.md)
 
 # Package index
 
@@ -127,16 +127,16 @@ License](https://enriqueph.github.io/OEIS.R/LICENSE.md)
 
 Validate an `ID` and download a complete sequence entry.
 
-- [`OEIS_check()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_check.md)
+- [`OEIS_check()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_check.md)
   : OEIS ID Validation
 
-- [`OEIS_ID()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_ID.md)
+- [`OEIS_ID()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_ID.md)
   :
 
   OEIS sequence authors from `internal format`, or from the sequence
   `ID`.
 
-- [`OEIS_sequence()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_sequence.md)
+- [`OEIS_sequence()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_sequence.md)
   :
 
   S3 class constructor for `OEIS_sequence`
@@ -146,88 +146,88 @@ Validate an `ID` and download a complete sequence entry.
 Read individual fields from a sequence `ID`, its parsed internal format,
 or an already-built `OEIS_sequence` object.
 
-- [`OEIS_description()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_description.md)
+- [`OEIS_description()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_description.md)
   : Get OEIS sequence description
 
-- [`OEIS_terms()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_terms.md)
+- [`OEIS_terms()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_terms.md)
   :
 
   Get OEIS sequence terms from `XML` document.
 
-- [`OEIS_offset()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_offset.md)
+- [`OEIS_offset()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_offset.md)
   :
 
   OEIS sequence offset from `xml2` data.
 
-- [`OEIS_comments()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_comments.md)
+- [`OEIS_comments()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_comments.md)
   :
 
   OEIS sequence comments lines from sequence `internal_format`
 
-- [`OEIS_links()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_links.md)
+- [`OEIS_links()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_links.md)
   : Links from sequence data
 
-- [`OEIS_example()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_example.md)
+- [`OEIS_example()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_example.md)
   :
 
   OEIS sequence example lines from sequence `internal_format`
 
-- [`OEIS_formula()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_formula.md)
+- [`OEIS_formula()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_formula.md)
   :
 
   OEIS sequence formula lines from sequence `internal_format`
 
-- [`OEIS_mathematica()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_mathematica.md)
+- [`OEIS_mathematica()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_mathematica.md)
   :
 
   OEIS Wolfram Mathematica code from sequence `internal_format`
 
-- [`OEIS_keywords()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_keywords.md)
+- [`OEIS_keywords()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_keywords.md)
   :
 
   OEIS sequence keywords from sequence `internal_format`
 
-- [`OEIS_author()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_author.md)
+- [`OEIS_author()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_author.md)
   :
 
   OEIS sequence authors from `internal format`, or from the sequence
   `ID`.
 
-- [`OEIS_date()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_date.md)
+- [`OEIS_date()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_date.md)
   :
 
   OEIS sequence creation date from `data.frame`
 
-- [`OEIS_extensions()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_extensions.md)
+- [`OEIS_extensions()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_extensions.md)
   :
 
   OEIS sequence extensions from sequence `internal_format`
 
-- [`OEIS_formerly()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_formerly.md)
+- [`OEIS_formerly()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_formerly.md)
   :
 
   Get OEIS sequence former `ID`
 
-- [`OEIS_status()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_status.md)
+- [`OEIS_status()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_status.md)
   : Get OEIS sequence status
 
 ## Cross references
 
 Sequences referenced by, in context with, or adjacent to a sequence.
 
-- [`OEIS_crossrefs()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_crossrefs.md)
+- [`OEIS_crossrefs()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_crossrefs.md)
   : OEIS Cross references
 
-- [`OEIS_cf()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_cf.md)
+- [`OEIS_cf()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_cf.md)
   :
 
   OEIS sequence linked cross references from sequence information
   `data.frame`
 
-- [`OEIS_seqs_in_context()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_seqs_in_context.md)
+- [`OEIS_seqs_in_context()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_seqs_in_context.md)
   : OEIS Sequences in context from from XML document
 
-- [`OEIS_seqs_adjacent()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_seqs_adjacent.md)
+- [`OEIS_seqs_adjacent()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_seqs_adjacent.md)
   : OEIS Adjacent sequences from XML document
 
 ## B-files (extended term lists)
@@ -235,17 +235,17 @@ Sequences referenced by, in context with, or adjacent to a sequence.
 OEIS sequences show a limited number of terms; b-files provide many
 more.
 
-- [`OEIS_bfile()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_bfile.md)
+- [`OEIS_bfile()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_bfile.md)
   :
 
   S3 class constructor for `bfile` data.
 
-- [`OEIS_bfile_url()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_bfile_url.md)
+- [`OEIS_bfile_url()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_bfile_url.md)
   :
 
   Get sequence data url in `bfile` format.
 
-- [`OEIS_download_bfile()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_download_bfile.md)
+- [`OEIS_download_bfile()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_download_bfile.md)
   : Download bfile from the OEIS
 
 ## Low-level access
@@ -253,48 +253,48 @@ more.
 URLs and raw document/format accessors used internally by the
 higher-level functions above.
 
-- [`OEIS_url()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_url.md)
+- [`OEIS_url()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_url.md)
   : Get sequence url in the OEIS server
 
-- [`OEIS_web_url()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_web_url.md)
+- [`OEIS_web_url()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_web_url.md)
   : OEIS server main web page url
 
-- [`OEIS_search_url()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_search_url.md)
+- [`OEIS_search_url()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_search_url.md)
   : Find url to search in OEIS a given text
 
-- [`OEIS_xml()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_xml.md)
+- [`OEIS_xml()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_xml.md)
   :
 
   Retrieves content from OEIS web as an `XML` document
 
-- [`OEIS_df()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_df.md)
+- [`OEIS_df()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_df.md)
   : Get OEIS sequence information lines from XML document data
 
-- [`OEIS_internal_format()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_internal_format.md)
+- [`OEIS_internal_format()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_internal_format.md)
   : Get sequence internal format
 
-- [`OEIS_total_sequences()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_total_sequences.md)
+- [`OEIS_total_sequences()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_total_sequences.md)
   : Retrieve the total number of sequences in the OEIS database
 
 ## Plotting
 
-- [`OEIS_ggplot()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_ggplot.md)
+- [`OEIS_ggplot()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_ggplot.md)
   : OEIS_ggplot Plot OEIS sequence with ggplot
-- [`plot(`*`<OEIS_sequence>`*`)`](https://enriqueph.github.io/OEIS.R/reference/plot.OEIS_sequence.md)
+- [`plot(`*`<OEIS_sequence>`*`)`](https://mathopentools.github.io/OEIS.R/reference/plot.OEIS_sequence.md)
   : Plot class OEIS_Sequence
 
 ## Citing
 
-- [`OEIS_bibtex()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_bibtex.md)
+- [`OEIS_bibtex()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_bibtex.md)
   : Getting BibTeX citation from OEIS sequence
-- [`author_list()`](https://enriqueph.github.io/OEIS.R/reference/author_list.md)
+- [`author_list()`](https://mathopentools.github.io/OEIS.R/reference/author_list.md)
   : Getting authors list from author vectors
 
 ## Utilities
 
-- [`` `%>%` ``](https://enriqueph.github.io/OEIS.R/reference/pipe.md) :
-  Pipe operator
-- [`char0toNULL()`](https://enriqueph.github.io/OEIS.R/reference/char0toNULL.md)
+- [`` `%>%` ``](https://mathopentools.github.io/OEIS.R/reference/pipe.md)
+  : Pipe operator
+- [`char0toNULL()`](https://mathopentools.github.io/OEIS.R/reference/char0toNULL.md)
   : Convert character(0) or list() into NULL
 
 # Articles
@@ -302,4 +302,4 @@ higher-level functions above.
 ### Articles
 
 - [Getting Started with
-  OEIS.R](https://enriqueph.github.io/OEIS.R/articles/OEIS.R-Getting-Started.md):
+  OEIS.R](https://mathopentools.github.io/OEIS.R/articles/OEIS.R-Getting-Started.md):

@@ -31,13 +31,13 @@ A character vector OEIS sequences in context IDs
 
 ## See also
 
-[`OEIS_seqs_in_context()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_seqs_in_context.md)
+[`OEIS_seqs_in_context()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_seqs_in_context.md)
 
-[`OEIS_crossrefs()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_crossrefs.md)
+[`OEIS_crossrefs()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_crossrefs.md)
 
-[`OEIS_cf()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_cf.md)
+[`OEIS_cf()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_cf.md)
 
-[`OEIS_xml()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_xml.md)
+[`OEIS_xml()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_xml.md)
 
 ## Examples
 

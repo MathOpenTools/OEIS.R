@@ -21,7 +21,7 @@ with tight loops over many sequences.
 ``` r
 
 # install.packages("devtools")
-devtools::install_github("EnriquePH/OEIS.R")
+devtools::install_github("MathOpenTools/OEIS.R")
 ```
 
 ### Loading the package
@@ -41,7 +41,7 @@ OEIS_web_url(license = TRUE)
 #> [1] "https://oeis.org/LICENSE"
 ```
 
-[`OEIS_search_url()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_search_url.md)
+[`OEIS_search_url()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_search_url.md)
 builds a URL for a free-text search of the encyclopedia:
 
 ``` r
@@ -55,14 +55,14 @@ OEIS_search_url("Dedekind psi function")
 ``` r
 
 OEIS_total_sequences()
-#> [1] 401275
+#> [1] 402907
 ```
 
 ## Fetching a sequence
 
 ### The `OEIS_sequence` S3 class
 
-[`OEIS_sequence()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_sequence.md)
+[`OEIS_sequence()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_sequence.md)
 takes an `ID` (a string of the form `"A"` followed by 6 digits) and
 downloads and parses the sequence’s full entry:
 
@@ -147,7 +147,7 @@ head(A001615$terms, 15)
 
 For longer runs, use the sequence’s **b-file**, which OEIS provides
 separately and which this package downloads via
-[`OEIS_bfile()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_bfile.md):
+[`OEIS_bfile()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_bfile.md):
 
 ``` r
 
@@ -190,7 +190,7 @@ kable(data.frame(link = A001615$links[1:5]))
 
 | link |
 |:---|
-| T. D. Noe and N. J. A. Sloane, [Table of n, a(n) for n = 1..10000](https://enriqueph.github.io/A001615/b001615.txt) |
+| T. D. Noe and N. J. A. Sloane, [Table of n, a(n) for n = 1..10000](https://mathopentools.github.io/A001615/b001615.txt) |
 | O. Bordelles and B. Cloitre, [An Alternating Sum Involving the Reciprocal of Certain Multiplicative Functions](https://cs.uwaterloo.ca/journals/JIS/VOL16/Bordelles/bord14.html), J. Int. Seq. 16 (2013) \#13.6.3. |
 | Harriet Fell, Morris Newman, and Edward Ordman, [Tables of genera of groups of linear fractional transformations](https://doi.org/10.6028/jres.067B.006), J. Res. Nat. Bur. Standards Sect. B 67B 1963 61-68. |
 | M. Hampejs, N. Holighaus, L. Toth and C. Wiesmeyr, [Representing and counting the subgroups of the group Zm X Zn](https://arxiv.org/abs/1211.1797), arXiv:1211.1797 \[math.GR\], 2012. |
@@ -230,7 +230,7 @@ A001615](OEIS.R-Getting-Started_files/figure-html/unnamed-chunk-18-1.png)
 
 ### `ggplot2`
 
-[`OEIS_ggplot()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_ggplot.md)
+[`OEIS_ggplot()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_ggplot.md)
 plots the full b-file (not just the leading terms shown above) and
 returns a normal `ggplot` object you can extend:
 
@@ -249,7 +249,7 @@ A001615](OEIS.R-Getting-Started_files/figure-html/unnamed-chunk-19-1.png)
 
 ## Citing a sequence
 
-[`OEIS_bibtex()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_bibtex.md)
+[`OEIS_bibtex()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_bibtex.md)
 builds a citable `bibentry` for a sequence, following the citation
 format suggested by [OEIS
 itself](https://oeis.org/wiki/Welcome#reference):
@@ -271,12 +271,12 @@ bref$note
 ## Working from just an `ID`
 
 Every accessor used above
-([`OEIS_description()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_description.md),
-[`OEIS_formula()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_formula.md),
+([`OEIS_description()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_description.md),
+[`OEIS_formula()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_formula.md),
 …) also works directly on a character `ID`, without building the full
 `OEIS_sequence` object first — useful when you only need one or two
 fields and want to avoid the extra requests
-[`OEIS_sequence()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_sequence.md)
+[`OEIS_sequence()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_sequence.md)
 makes (crossrefs and b-file, in particular, each cost a separate
 request):
 
@@ -334,19 +334,18 @@ sessionInfo()
 #> [1] stats     graphics  grDevices utils     datasets  methods   base     
 #> 
 #> other attached packages:
-#> [1] ggplot2_4.0.3 knitr_1.52    OEIS.R_0.2.0 
+#> [1] ggplot2_4.0.5 knitr_1.52    OEIS.R_0.2.0 
 #> 
 #> loaded via a namespace (and not attached):
-#>  [1] gtable_0.3.6       jsonlite_2.0.0     compiler_4.6.2     selectr_0.8-0     
-#>  [5] xml2_1.6.0         jquerylib_0.1.4    systemfonts_1.3.2  scales_1.4.0      
-#>  [9] textshaping_1.0.5  yaml_2.3.12        fastmap_1.2.0      R6_2.6.1          
-#> [13] labeling_0.4.3     generics_0.1.4     curl_8.1.0         desc_1.4.3        
-#> [17] lubridate_1.9.5    pillar_1.11.1      bslib_0.12.0       RColorBrewer_1.1-3
-#> [21] rlang_1.3.0        cachem_1.1.0       xfun_0.62          fs_2.1.0          
-#> [25] sass_0.4.10        S7_0.2.2           otel_0.3.0         timechange_0.4.0  
+#>  [1] gtable_0.3.6       jsonlite_2.0.0     compiler_4.6.2     selectr_0.8-1     
+#>  [5] xml2_1.6.0         jquerylib_0.1.4    systemfonts_1.3.6  scales_1.4.0      
+#>  [9] textshaping_1.1.0  yaml_2.3.12        fastmap_1.2.0      R6_2.6.1          
+#> [13] labeling_0.4.3     generics_0.1.4     curl_8.3.0         desc_1.4.3        
+#> [17] lubridate_1.9.5    bslib_0.12.0       pillar_1.11.1      RColorBrewer_1.1-3
+#> [21] rlang_1.3.0        cachem_1.1.0       xfun_0.63          fs_2.1.0          
+#> [25] sass_0.5.0         S7_1.0.1           otel_0.3.0         timechange_0.4.0  
 #> [29] cli_3.6.6          withr_3.0.3        pkgdown_2.2.1      magrittr_2.0.5    
-#> [33] digest_0.6.39      rvest_1.0.5        grid_4.6.2         lifecycle_1.0.5   
-#> [37] vctrs_0.7.3        evaluate_1.0.5     glue_1.8.1         farver_2.1.2      
-#> [41] ragg_1.5.2         rmarkdown_2.32     httr_1.4.9         tools_4.6.2       
-#> [45] htmltools_0.5.9
+#> [33] digest_0.6.39      rvest_1.1.0        grid_4.6.2         lifecycle_1.0.5   
+#> [37] vctrs_0.7.4        evaluate_1.0.5     glue_1.8.1         farver_2.1.2      
+#> [41] ragg_1.6.0         rmarkdown_2.32     tools_4.6.2        htmltools_0.5.9
 ```

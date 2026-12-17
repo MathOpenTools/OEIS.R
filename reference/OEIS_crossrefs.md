@@ -31,15 +31,15 @@ sequences in context and adjacent sequences.
 
 ## See also
 
-[`OEIS_seqs_in_context()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_seqs_in_context.md)
+[`OEIS_seqs_in_context()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_seqs_in_context.md)
 
-[`OEIS_seqs_adjacent()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_seqs_adjacent.md)
+[`OEIS_seqs_adjacent()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_seqs_adjacent.md)
 
-[`OEIS_cf()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_cf.md)
+[`OEIS_cf()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_cf.md)
 
-[`OEIS_df()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_df.md)
+[`OEIS_df()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_df.md)
 
-[`OEIS_xml()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_xml.md)
+[`OEIS_xml()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_xml.md)
 
 ## Examples
 

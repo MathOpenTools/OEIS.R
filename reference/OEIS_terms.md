@@ -37,23 +37,23 @@ A character list with the OEIS sequence terms.
 ## Note
 
 For more terms see
-[`OEIS_bfile()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_bfile.md).
+[`OEIS_bfile()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_bfile.md).
 
 ## See also
 
-- [`OEIS_internal_format()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_internal_format.md)
+- [`OEIS_internal_format()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_internal_format.md)
 
 &nbsp;
 
-- [`OEIS_sequence()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_sequence.md)
+- [`OEIS_sequence()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_sequence.md)
 
 &nbsp;
 
-- [`OEIS_bfile()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_bfile.md)
+- [`OEIS_bfile()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_bfile.md)
 
 &nbsp;
 
-- [`OEIS_xml()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_xml.md)
+- [`OEIS_xml()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_xml.md)
 
 ## Examples
 

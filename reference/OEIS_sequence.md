@@ -27,39 +27,39 @@ From](https://oeis.org/eishelp2.html#RS)
 
 ## See also
 
-- [`OEIS_check()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_check.md)
+- [`OEIS_check()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_check.md)
 
 &nbsp;
 
-- [`OEIS_url()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_url.md)
+- [`OEIS_url()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_url.md)
 
 &nbsp;
 
-- [`OEIS_description()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_description.md)
+- [`OEIS_description()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_description.md)
 
 &nbsp;
 
-- [`OEIS_formerly()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_formerly.md)
+- [`OEIS_formerly()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_formerly.md)
 
 &nbsp;
 
-- [`OEIS_bfile()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_bfile.md)
+- [`OEIS_bfile()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_bfile.md)
 
 &nbsp;
 
-- [`OEIS_terms()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_terms.md)
+- [`OEIS_terms()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_terms.md)
 
 &nbsp;
 
-- [`OEIS_xml()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_xml.md)
+- [`OEIS_xml()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_xml.md)
 
 &nbsp;
 
-- [`OEIS_internal_format()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_internal_format.md)
+- [`OEIS_internal_format()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_internal_format.md)
 
 &nbsp;
 
-- [`OEIS_df()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_df.md)
+- [`OEIS_df()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_df.md)
 
 ## Examples
 

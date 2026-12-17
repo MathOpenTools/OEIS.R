@@ -38,7 +38,7 @@
 <li class="nav-item"><form class="form-inline" role="search">
  <input class="form-control" type="search" name="search-input" id="search-input" autocomplete="off" aria-label="Search site" placeholder="Search for" data-search-index="search.json">
 </form></li>
-<li class="nav-item"><a class="external-link nav-link" href="https://github.com/EnriquePH/OEIS.R/" aria-label="GitHub"><span class="fa fab fa-github fa-lg"></span></a></li>
+<li class="nav-item"><a class="external-link nav-link" href="https://github.com/MathOpenTools/OEIS.R/" aria-label="GitHub"><span class="fa fab fa-github fa-lg"></span></a></li>
       </ul>
 </div>
 
@@ -50,22 +50,22 @@
 <div class="section level1">
 <div class="page-header"><h1 id="oeisr">OEIS.R<a class="anchor" aria-label="anchor" href="#oeisr"></a>
 </h1></div>
-<p><img src="https://raw.githubusercontent.com/EnriquePH/OEIS.R/master/sticker/OEIS.R-sticker.png" align="right" height="200" alt="OEIS.R hexagon sticker"></p>
+<p><img src="https://raw.githubusercontent.com/MathOpenTools/OEIS.R/main/sticker/OEIS.R-sticker.png" align="right" height="200" alt="OEIS.R hexagon sticker"></p>
 <p><strong>Access sequences from the <a href="https://oeis.org/" class="external-link">On-Line Encyclopedia of Integer Sequences (OEIS)</a> directly from R</strong></p>
 <p>OEIS is one of the world’s most valuable mathematical resources: thousands of integer sequences with formulas, comments, references, and code. It has contributed to mathematical discoveries and is cited in over 6000 articles. <strong>OEIS.R</strong> brings this data to R in a structured way, making it easy to visualize, analyze, and use in mathematical hypotheses or contributions to OEIS.</p>
-<p>Full documentation and function reference: <a href="https://enriqueph.github.io/OEIS.R/" class="uri">https://enriqueph.github.io/OEIS.R/</a></p>
+<p>Full documentation and function reference: <a href="https://mathopentools.github.io/OEIS.R/" class="uri">https://mathopentools.github.io/OEIS.R/</a></p>
 <div class="section level2">
 <h2 id="installation">Installation<a class="anchor" aria-label="anchor" href="#installation"></a>
 </h2>
 <div class="sourceCode" id="cb1"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co"># install.packages("devtools")  # if you don't have it</span></span>
-<span><span class="fu">devtools</span><span class="fu">::</span><span class="fu">install_github</span><span class="op">(</span><span class="st">"EnriquePH/OEIS.R"</span><span class="op">)</span></span></code></pre></div>
+<span><span class="fu">devtools</span><span class="fu">::</span><span class="fu">install_github</span><span class="op">(</span><span class="st">"MathOpenTools/OEIS.R"</span><span class="op">)</span></span></code></pre></div>
 </div>
 <div class="section level2">
 <h2 id="quick-start">Quick Start<a class="anchor" aria-label="anchor" href="#quick-start"></a>
 </h2>
 <div class="sourceCode" id="cb2"><pre class="downlit sourceCode r">
-<code class="sourceCode R"><span><span class="kw"><a href="https://rdrr.io/r/base/library.html" class="external-link">library</a></span><span class="op">(</span><span class="va"><a href="https://github.com/EnriquePH/OEIS.R" class="external-link">OEIS.R</a></span><span class="op">)</span></span>
+<code class="sourceCode R"><span><span class="kw"><a href="https://rdrr.io/r/base/library.html" class="external-link">library</a></span><span class="op">(</span><span class="va"><a href="https://github.com/MathOpenTools/OEIS.R" class="external-link">OEIS.R</a></span><span class="op">)</span></span>
 <span></span>
 <span><span class="co"># Download the Fibonacci sequence (A000045)</span></span>
 <span><span class="va">fib</span> <span class="op">&lt;-</span> <span class="fu"><a href="reference/OEIS_sequence.html">OEIS_sequence</a></span><span class="op">(</span><span class="st">"A000045"</span><span class="op">)</span></span>
@@ -91,7 +91,7 @@
 <span>  <span class="fu"><a href="https://ggplot2.tidyverse.org/reference/geom_point.html" class="external-link">geom_point</a></span><span class="op">(</span>size <span class="op">=</span> <span class="fl">0.5</span>, color <span class="op">=</span> <span class="st">"green"</span><span class="op">)</span> <span class="op">+</span></span>
 <span>  <span class="fu"><a href="https://ggplot2.tidyverse.org/reference/labs.html" class="external-link">labs</a></span><span class="op">(</span>title <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/paste.html" class="external-link">paste</a></span><span class="op">(</span><span class="st">"OEIS"</span>, <span class="va">id</span>, <span class="st">"-"</span>, <span class="fu"><a href="reference/OEIS_description.html">OEIS_description</a></span><span class="op">(</span><span class="va">x</span><span class="op">)</span><span class="op">)</span><span class="op">)</span></span></code></pre></div>
 <div class="float">
-<img src="https://raw.githubusercontent.com/EnriquePH/OEIS.R/master/img/A001615.png" alt="Plot of OEIS sequence A001615, the Dedekind psi function"><div class="figcaption">Plot of OEIS sequence A001615, the Dedekind psi function</div>
+<img src="https://raw.githubusercontent.com/MathOpenTools/OEIS.R/main/img/A001615.png" alt="Plot of OEIS sequence A001615, the Dedekind psi function"><div class="figcaption">Plot of OEIS sequence A001615, the Dedekind psi function</div>
 </div>
 </div>
 <div class="section level2">
@@ -122,7 +122,7 @@
 <div class="sourceCode" id="cb4"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/utils/citation.html" class="external-link">citation</a></span><span class="op">(</span><span class="st">"OEIS.R"</span><span class="op">)</span></span></code></pre></div>
 <p>(GitHub’s “Cite this repository” button on this repo’s page uses <a href="CITATION.cff"><code>CITATION.cff</code></a> and gives the same citation in APA/BibTeX.)</p>
-<p>To cite an individual OEIS sequence you’ve fetched (e.g. in a paper), use <a href="https://github.com/EnriquePH/OEIS.R" class="external-link"><code>OEIS_bibtex()</code></a> instead:</p>
+<p>To cite an individual OEIS sequence you’ve fetched (e.g. in a paper), use <a href="https://github.com/MathOpenTools/OEIS.R" class="external-link"><code>OEIS_bibtex()</code></a> instead:</p>
 <div class="sourceCode" id="cb5"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">x</span> <span class="op">&lt;-</span> <span class="fu"><a href="reference/OEIS_sequence.html">OEIS_sequence</a></span><span class="op">(</span><span class="st">"A001615"</span><span class="op">)</span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/base/print.html" class="external-link">print</a></span><span class="op">(</span><span class="fu"><a href="reference/OEIS_bibtex.html">OEIS_bibtex</a></span><span class="op">(</span><span class="va">x</span><span class="op">)</span>, style <span class="op">=</span> <span class="st">"Bibtex"</span><span class="op">)</span></span></code></pre></div>
@@ -149,8 +149,8 @@
   </main><aside class="col-md-3"><div class="links">
 <h2 data-toc-skip>Links</h2>
 <ul class="list-unstyled">
-<li><a href="https://github.com/EnriquePH/OEIS.R/" class="external-link">Browse source code</a></li>
-<li><a href="https://github.com/EnriquePH/OEIS.R/issues" class="external-link">Report a bug</a></li>
+<li><a href="https://github.com/MathOpenTools/OEIS.R/" class="external-link">Browse source code</a></li>
+<li><a href="https://github.com/MathOpenTools/OEIS.R/issues" class="external-link">Report a bug</a></li>
 </ul>
 </div>
 

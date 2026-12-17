@@ -23,11 +23,11 @@ ID
 
 ## See also
 
-- [`OEIS_url()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_url.md)
+- [`OEIS_url()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_url.md)
 
 &nbsp;
 
-- [`OEIS_ID()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_ID.md)
+- [`OEIS_ID()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_ID.md)
 
 ## Examples
 

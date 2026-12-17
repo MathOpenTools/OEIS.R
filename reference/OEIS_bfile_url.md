@@ -29,11 +29,11 @@ A string with the sequence **bfile** url, or the **bfile** file name
 
 ## See also
 
-- [`OEIS_url()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_url.md)
+- [`OEIS_url()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_url.md)
 
 &nbsp;
 
-- [`OEIS_check()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_check.md)
+- [`OEIS_check()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_check.md)
 
 ## Examples
 

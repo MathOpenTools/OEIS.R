@@ -105,5 +105,6 @@ page or a snippet of the raw response is very helpful.
 ## License
 
 By contributing, you agree that your contributions will be licensed
-under the same [MIT License](https://enriqueph.github.io/OEIS.R/LICENSE)
-that covers the rest of the project.
+under the same [MIT
+License](https://mathopentools.github.io/OEIS.R/LICENSE) that covers the
+rest of the project.

@@ -25,11 +25,11 @@ From](https://oeis.org/eishelp2.html#RS)
 
 ## See also
 
-- [`OEIS_xml()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_xml.md)
+- [`OEIS_xml()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_xml.md)
 
 &nbsp;
 
-- [`OEIS_sequence()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_sequence.md)
+- [`OEIS_sequence()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_sequence.md)
 
 ## Examples
 

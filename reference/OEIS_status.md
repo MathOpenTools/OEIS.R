@@ -42,15 +42,15 @@ Possible status can be:
 
 ## See also
 
-- [`OEIS_check()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_check.md)
+- [`OEIS_check()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_check.md)
 
 &nbsp;
 
-- [`OEIS_df()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_df.md)
+- [`OEIS_df()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_df.md)
 
 &nbsp;
 
-- [`OEIS_xml()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_xml.md)
+- [`OEIS_xml()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_xml.md)
 
 ## Examples
 

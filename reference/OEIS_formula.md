@@ -37,13 +37,13 @@ there are no formulae.
 
 ## See also
 
-[`OEIS_description()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_description.md)
+[`OEIS_description()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_description.md)
 
-[`OEIS_internal_format()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_internal_format.md)
+[`OEIS_internal_format()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_internal_format.md)
 
-[`OEIS_sequence()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_sequence.md)
+[`OEIS_sequence()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_sequence.md)
 
-[`OEIS_example()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_example.md)
+[`OEIS_example()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_example.md)
 
 ## Examples
 

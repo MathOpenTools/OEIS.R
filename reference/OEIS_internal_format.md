@@ -23,7 +23,7 @@ OEIS_internal_format(ID)
 
 An object of the classes `data.frame` and `OEIS_internal` with the full
 sequence text internal format.
-[`OEIS_check()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_check.md)
+[`OEIS_check()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_check.md)
 
 ## References
 
@@ -31,15 +31,15 @@ sequence text internal format.
 
 ## See also
 
-- [`OEIS_url()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_url.md)
+- [`OEIS_url()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_url.md)
 
 &nbsp;
 
-- [`OEIS_xml()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_xml.md)
+- [`OEIS_xml()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_xml.md)
 
 &nbsp;
 
-- [`OEIS_ID()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_ID.md)
+- [`OEIS_ID()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_ID.md)
 
 ## Examples
 

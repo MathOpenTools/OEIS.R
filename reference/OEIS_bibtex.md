@@ -73,7 +73,7 @@ For more help on `bibentry` class, see:
 
 &nbsp;
 
-- [`OEIS_author()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_author.md)
+- [`OEIS_author()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_author.md)
 
 ## Examples
 

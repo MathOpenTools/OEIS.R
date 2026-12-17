@@ -33,19 +33,19 @@ A string with the OEIS sequence description.
 
 ## See also
 
-- [`OEIS_internal_format()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_internal_format.md)
+- [`OEIS_internal_format()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_internal_format.md)
 
 &nbsp;
 
-- [`OEIS_sequence()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_sequence.md)
+- [`OEIS_sequence()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_sequence.md)
 
 &nbsp;
 
-- [`OEIS_xml()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_xml.md)
+- [`OEIS_xml()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_xml.md)
 
 &nbsp;
 
-- [`OEIS_check()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_check.md)
+- [`OEIS_check()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_check.md)
 
 ## Examples
 

@@ -31,11 +31,11 @@ An (invisible) integer code, 0 for success and non-zero for failure.
 
 ## See also
 
-- [`OEIS_bfile_url()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_bfile_url.md)
+- [`OEIS_bfile_url()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_bfile_url.md)
 
 &nbsp;
 
-- [`OEIS_bfile()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_bfile.md)
+- [`OEIS_bfile()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_bfile.md)
 
 ## Examples
 

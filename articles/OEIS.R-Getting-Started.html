@@ -36,7 +36,7 @@
 <li class="nav-item"><form class="form-inline" role="search">
  <input class="form-control" type="search" name="search-input" id="search-input" autocomplete="off" aria-label="Search site" placeholder="Search for" data-search-index="../search.json">
 </form></li>
-<li class="nav-item"><a class="external-link nav-link" href="https://github.com/EnriquePH/OEIS.R/" aria-label="GitHub"><span class="fa fab fa-github fa-lg"></span></a></li>
+<li class="nav-item"><a class="external-link nav-link" href="https://github.com/MathOpenTools/OEIS.R/" aria-label="GitHub"><span class="fa fab fa-github fa-lg"></span></a></li>
       </ul>
 </div>
 
@@ -54,9 +54,9 @@
                         <h4 data-toc-skip class="author">Enrique Pérez
 Herrero</h4>
             
-            <h4 data-toc-skip class="date">2026-11-11</h4>
+            <h4 data-toc-skip class="date">2026-12-17</h4>
       
-      <small class="dont-index">Source: <a href="https://github.com/EnriquePH/OEIS.R/blob/main/vignettes/OEIS.R-Getting-Started.Rmd" class="external-link"><code>vignettes/OEIS.R-Getting-Started.Rmd</code></a></small>
+      <small class="dont-index">Source: <a href="https://github.com/MathOpenTools/OEIS.R/blob/main/vignettes/OEIS.R-Getting-Started.Rmd" class="external-link"><code>vignettes/OEIS.R-Getting-Started.Rmd</code></a></small>
       <div class="d-none name"><code>OEIS.R-Getting-Started.Rmd</code></div>
     </div>
 
@@ -83,13 +83,13 @@ avoid hammering the server with tight loops over many sequences.</p>
 </h3>
 <div class="sourceCode" id="cb1"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co"># install.packages("devtools")</span></span>
-<span><span class="fu">devtools</span><span class="fu">::</span><span class="fu">install_github</span><span class="op">(</span><span class="st">"EnriquePH/OEIS.R"</span><span class="op">)</span></span></code></pre></div>
+<span><span class="fu">devtools</span><span class="fu">::</span><span class="fu">install_github</span><span class="op">(</span><span class="st">"MathOpenTools/OEIS.R"</span><span class="op">)</span></span></code></pre></div>
 </div>
 <div class="section level3">
 <h3 id="loading-the-package">Loading the package<a class="anchor" aria-label="anchor" href="#loading-the-package"></a>
 </h3>
 <div class="sourceCode" id="cb2"><pre class="downlit sourceCode r">
-<code class="sourceCode R"><span><span class="kw"><a href="https://rdrr.io/r/base/library.html" class="external-link">library</a></span><span class="op">(</span><span class="va"><a href="https://github.com/EnriquePH/OEIS.R" class="external-link">OEIS.R</a></span><span class="op">)</span></span></code></pre></div>
+<code class="sourceCode R"><span><span class="kw"><a href="https://rdrr.io/r/base/library.html" class="external-link">library</a></span><span class="op">(</span><span class="va"><a href="https://github.com/MathOpenTools/OEIS.R" class="external-link">OEIS.R</a></span><span class="op">)</span></span></code></pre></div>
 </div>
 <div class="section level3">
 <h3 id="oeis-urls">OEIS urls<a class="anchor" aria-label="anchor" href="#oeis-urls"></a>
@@ -110,7 +110,7 @@ the encyclopedia:</p>
 </h3>
 <div class="sourceCode" id="cb5"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="../reference/OEIS_total_sequences.html">OEIS_total_sequences</a></span><span class="op">(</span><span class="op">)</span></span>
-<span><span class="co">#&gt; [1] 401275</span></span></code></pre></div>
+<span><span class="co">#&gt; [1] 402907</span></span></code></pre></div>
 </div>
 <div class="section level2">
 <h2 id="fetching-a-sequence">Fetching a sequence<a class="anchor" aria-label="anchor" href="#fetching-a-sequence"></a>
@@ -382,21 +382,20 @@ object directly:</p>
 <span><span class="co">#&gt; [1] stats     graphics  grDevices utils     datasets  methods   base     </span></span>
 <span><span class="co">#&gt; </span></span>
 <span><span class="co">#&gt; other attached packages:</span></span>
-<span><span class="co">#&gt; [1] ggplot2_4.0.3 knitr_1.52    OEIS.R_0.2.0 </span></span>
+<span><span class="co">#&gt; [1] ggplot2_4.0.5 knitr_1.52    OEIS.R_0.2.0 </span></span>
 <span><span class="co">#&gt; </span></span>
 <span><span class="co">#&gt; loaded via a namespace (and not attached):</span></span>
-<span><span class="co">#&gt;  [1] gtable_0.3.6       jsonlite_2.0.0     compiler_4.6.2     selectr_0.8-0     </span></span>
-<span><span class="co">#&gt;  [5] xml2_1.6.0         jquerylib_0.1.4    systemfonts_1.3.2  scales_1.4.0      </span></span>
-<span><span class="co">#&gt;  [9] textshaping_1.0.5  yaml_2.3.12        fastmap_1.2.0      R6_2.6.1          </span></span>
-<span><span class="co">#&gt; [13] labeling_0.4.3     generics_0.1.4     curl_8.1.0         desc_1.4.3        </span></span>
-<span><span class="co">#&gt; [17] lubridate_1.9.5    pillar_1.11.1      bslib_0.12.0       RColorBrewer_1.1-3</span></span>
-<span><span class="co">#&gt; [21] rlang_1.3.0        cachem_1.1.0       xfun_0.62          fs_2.1.0          </span></span>
-<span><span class="co">#&gt; [25] sass_0.4.10        S7_0.2.2           otel_0.3.0         timechange_0.4.0  </span></span>
+<span><span class="co">#&gt;  [1] gtable_0.3.6       jsonlite_2.0.0     compiler_4.6.2     selectr_0.8-1     </span></span>
+<span><span class="co">#&gt;  [5] xml2_1.6.0         jquerylib_0.1.4    systemfonts_1.3.6  scales_1.4.0      </span></span>
+<span><span class="co">#&gt;  [9] textshaping_1.1.0  yaml_2.3.12        fastmap_1.2.0      R6_2.6.1          </span></span>
+<span><span class="co">#&gt; [13] labeling_0.4.3     generics_0.1.4     curl_8.3.0         desc_1.4.3        </span></span>
+<span><span class="co">#&gt; [17] lubridate_1.9.5    bslib_0.12.0       pillar_1.11.1      RColorBrewer_1.1-3</span></span>
+<span><span class="co">#&gt; [21] rlang_1.3.0        cachem_1.1.0       xfun_0.63          fs_2.1.0          </span></span>
+<span><span class="co">#&gt; [25] sass_0.5.0         S7_1.0.1           otel_0.3.0         timechange_0.4.0  </span></span>
 <span><span class="co">#&gt; [29] cli_3.6.6          withr_3.0.3        pkgdown_2.2.1      magrittr_2.0.5    </span></span>
-<span><span class="co">#&gt; [33] digest_0.6.39      rvest_1.0.5        grid_4.6.2         lifecycle_1.0.5   </span></span>
-<span><span class="co">#&gt; [37] vctrs_0.7.3        evaluate_1.0.5     glue_1.8.1         farver_2.1.2      </span></span>
-<span><span class="co">#&gt; [41] ragg_1.5.2         rmarkdown_2.32     httr_1.4.9         tools_4.6.2       </span></span>
-<span><span class="co">#&gt; [45] htmltools_0.5.9</span></span></code></pre></div>
+<span><span class="co">#&gt; [33] digest_0.6.39      rvest_1.1.0        grid_4.6.2         lifecycle_1.0.5   </span></span>
+<span><span class="co">#&gt; [37] vctrs_0.7.4        evaluate_1.0.5     glue_1.8.1         farver_2.1.2      </span></span>
+<span><span class="co">#&gt; [41] ragg_1.6.0         rmarkdown_2.32     tools_4.6.2        htmltools_0.5.9</span></span></code></pre></div>
 </div>
   </main><aside class="col-md-3"><nav id="toc" aria-label="Table of contents"><h2>On this page</h2>
     </nav></aside>

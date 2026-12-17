@@ -1,7 +1,7 @@
 # OEIS.R
 
 ![OEIS.R hexagon
-sticker](https://raw.githubusercontent.com/EnriquePH/OEIS.R/master/sticker/OEIS.R-sticker.png)
+sticker](https://raw.githubusercontent.com/MathOpenTools/OEIS.R/main/sticker/OEIS.R-sticker.png)
 
 **Access sequences from the [On-Line Encyclopedia of Integer Sequences
 (OEIS)](https://oeis.org/) directly from R**
@@ -14,14 +14,14 @@ way, making it easy to visualize, analyze, and use in mathematical
 hypotheses or contributions to OEIS.
 
 Full documentation and function reference:
-<https://enriqueph.github.io/OEIS.R/>
+<https://mathopentools.github.io/OEIS.R/>
 
 ## Installation
 
 ``` r
 
 # install.packages("devtools")  # if you don't have it
-devtools::install_github("EnriquePH/OEIS.R")
+devtools::install_github("MathOpenTools/OEIS.R")
 ```
 
 ## Quick Start
@@ -57,7 +57,7 @@ OEIS_ggplot(x) +
 ```
 
 ![Plot of OEIS sequence A001615, the Dedekind psi
-function](https://raw.githubusercontent.com/EnriquePH/OEIS.R/master/img/A001615.png)
+function](https://raw.githubusercontent.com/MathOpenTools/OEIS.R/main/img/A001615.png)
 
 Plot of OEIS sequence A001615, the Dedekind psi function
 
@@ -91,11 +91,11 @@ citation("OEIS.R")
 ```
 
 (GitHub’s “Cite this repository” button on this repo’s page uses
-[`CITATION.cff`](https://enriqueph.github.io/OEIS.R/CITATION.cff) and
-gives the same citation in APA/BibTeX.)
+[`CITATION.cff`](https://mathopentools.github.io/OEIS.R/CITATION.cff)
+and gives the same citation in APA/BibTeX.)
 
 To cite an individual OEIS sequence you’ve fetched (e.g. in a paper),
-use [`OEIS_bibtex()`](https://github.com/EnriquePH/OEIS.R) instead:
+use [`OEIS_bibtex()`](https://github.com/MathOpenTools/OEIS.R) instead:
 
 ``` r
 
@@ -106,7 +106,7 @@ print(OEIS_bibtex(x), style = "Bibtex")
 ## Contributing
 
 Contributions are welcome! See
-[CONTRIBUTING.md](https://enriqueph.github.io/OEIS.R/CONTRIBUTING.md)
+[CONTRIBUTING.md](https://mathopentools.github.io/OEIS.R/CONTRIBUTING.md)
 for how to set up a development environment, run the test suite, and
 submit pull requests.
 
@@ -119,4 +119,4 @@ Enrique Pérez Herrero
 
 **Built with [RStudio](https://posit.co/download/rstudio-desktop/)** •
 Licensed under the [MIT
-License](https://enriqueph.github.io/OEIS.R/LICENSE.md)
+License](https://mathopentools.github.io/OEIS.R/LICENSE.md)

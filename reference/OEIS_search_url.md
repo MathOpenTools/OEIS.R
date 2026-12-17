@@ -20,11 +20,11 @@ A string with the search url in OEIS
 
 ## See also
 
-- [`OEIS_web_url()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_web_url.md)
+- [`OEIS_web_url()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_web_url.md)
 
 &nbsp;
 
-- [`OEIS_sequence()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_sequence.md)
+- [`OEIS_sequence()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_sequence.md)
 
 ## Examples
 

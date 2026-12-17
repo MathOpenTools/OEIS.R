@@ -1,5 +1,11 @@
 # Changelog
 
+## OEIS.R (development version)
+
+- Active again, in the MathOpenTools organization
+  (<https://github.com/MathOpenTools/OEIS.R>); it was archived on
+  2026-12-12.
+
 ## OEIS.R 0.2.0
 
 OEIS redesigned its sequence pages (the old `<tt>`/table-based HTML
@@ -10,36 +16,36 @@ release re-targets all of that scraping at the new page structure and
 fixes a couple of latent parsing bugs found along the way.
 
 - Fixed
-  [`OEIS_df()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_df.md)
+  [`OEIS_df()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_df.md)
   (and everything built on it:
-  [`OEIS_status()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_status.md),
-  [`OEIS_crossrefs()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_crossrefs.md),
-  [`OEIS_cf()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_cf.md),
-  [`OEIS_seqs_in_context()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_seqs_in_context.md),
-  [`OEIS_seqs_adjacent()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_seqs_adjacent.md),
+  [`OEIS_status()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_status.md),
+  [`OEIS_crossrefs()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_crossrefs.md),
+  [`OEIS_cf()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_cf.md),
+  [`OEIS_seqs_in_context()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_seqs_in_context.md),
+  [`OEIS_seqs_adjacent()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_seqs_adjacent.md),
   and the `OEIS_xml` methods of
-  [`OEIS_comments()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_comments.md),
-  [`OEIS_links()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_links.md),
-  [`OEIS_example()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_example.md),
-  [`OEIS_formula()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_formula.md),
-  [`OEIS_mathematica()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_mathematica.md),
-  [`OEIS_extensions()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_extensions.md),
-  [`OEIS_author()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_author.md),
-  [`OEIS_date()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_date.md))
+  [`OEIS_comments()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_comments.md),
+  [`OEIS_links()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_links.md),
+  [`OEIS_example()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_example.md),
+  [`OEIS_formula()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_formula.md),
+  [`OEIS_mathematica()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_mathematica.md),
+  [`OEIS_extensions()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_extensions.md),
+  [`OEIS_author()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_author.md),
+  [`OEIS_date()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_date.md))
   to use OEIS’s current page markup. This was the root cause of
-  [`OEIS_sequence()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_sequence.md)
+  [`OEIS_sequence()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_sequence.md)
   failing outright.
 - Fixed `OEIS_description.OEIS_xml()`, `OEIS_formerly.OEIS_xml()`,
   `OEIS_terms.OEIS_xml()`, `OEIS_offset.OEIS_xml()`, and
   `OEIS_keywords.OEIS_xml()`, which relied on `<tt>` elements that no
   longer exist on the page.
 - Fixed a bug in
-  [`OEIS_formerly()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_formerly.md)
+  [`OEIS_formerly()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_formerly.md)
   that returned the sequence’s revision number and last-modified
   timestamp (e.g. `"#400"`, `"Jun"`, `"2026"`) alongside, or instead of,
   the actual M-/N-number.
 - Fixed
-  [`OEIS_total_sequences()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_total_sequences.md),
+  [`OEIS_total_sequences()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_total_sequences.md),
   which no longer matched OEIS’s front page markup; it now reads the
   total from `div.dbinfo` and returns `NA_integer_` (instead of a
   silently stale hardcoded count) when the page can’t be parsed.
@@ -47,7 +53,7 @@ fixes a couple of latent parsing bugs found along the way.
   the total-sequences count is now extracted with base R regular
   expressions, consistent with the rest of the package.
 - `.onAttach()` no longer prints a hardcoded, stale sequence count when
-  [`OEIS_total_sequences()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_total_sequences.md)
+  [`OEIS_total_sequences()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_total_sequences.md)
   fails.
 - Updated `README.md`: fixed Quick Start examples that referenced
   functions that don’t exist (`OEIS_plot()`, `OEIS_name()`), removed an
@@ -88,19 +94,19 @@ fixes a couple of latent parsing bugs found along the way.
   (rather than mixing in the base `|>` pipe).
 - Added `tests/testthat/test_offline_accessors.R`, covering the
   `OEIS_*.OEIS_sequence` accessor methods,
-  [`OEIS_bibtex()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_bibtex.md),
-  [`OEIS_ggplot()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_ggplot.md),
-  [`plot.OEIS_sequence()`](https://enriqueph.github.io/OEIS.R/reference/plot.OEIS_sequence.md),
+  [`OEIS_bibtex()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_bibtex.md),
+  [`OEIS_ggplot()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_ggplot.md),
+  [`plot.OEIS_sequence()`](https://mathopentools.github.io/OEIS.R/reference/plot.OEIS_sequence.md),
   `OEIS_ID.OEIS_bfile()`,
-  [`OEIS_bfile_url()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_bfile_url.md),
-  [`author_list()`](https://enriqueph.github.io/OEIS.R/reference/author_list.md),
+  [`OEIS_bfile_url()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_bfile_url.md),
+  [`author_list()`](https://mathopentools.github.io/OEIS.R/reference/author_list.md),
   and
-  [`char0toNULL()`](https://enriqueph.github.io/OEIS.R/reference/char0toNULL.md)
+  [`char0toNULL()`](https://mathopentools.github.io/OEIS.R/reference/char0toNULL.md)
   against a hand-built fake `OEIS_sequence` object. Unlike the rest of
   the suite, these tests need no network access at all, so they keep
   running (and keep contributing to coverage) even while `oeis.org` is
   blocking CI traffic — this is what caught the
-  [`OEIS_comments()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_comments.md)
+  [`OEIS_comments()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_comments.md)
   bug above.
 
 ## OEIS.R 0.1.0.1

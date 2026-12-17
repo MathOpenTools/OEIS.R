@@ -20,11 +20,11 @@ A graphic object of the classes `gg` and `ggplot`
 
 ## See also
 
-- [`OEIS_bibtex()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_bibtex.md)
+- [`OEIS_bibtex()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_bibtex.md)
 
 &nbsp;
 
-- [`OEIS_sequence()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_sequence.md)
+- [`OEIS_sequence()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_sequence.md)
 
 ## Examples
 

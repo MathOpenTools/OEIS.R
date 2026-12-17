@@ -32,19 +32,19 @@ A character vector with the OEIS sequence keywords.
 
 ## See also
 
-- [`OEIS_author()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_author.md)
+- [`OEIS_author()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_author.md)
 
 &nbsp;
 
-- [`OEIS_sequence()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_sequence.md)
+- [`OEIS_sequence()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_sequence.md)
 
 &nbsp;
 
-- [`OEIS_internal_format()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_internal_format.md)
+- [`OEIS_internal_format()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_internal_format.md)
 
 &nbsp;
 
-- [`OEIS_xml()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_xml.md)
+- [`OEIS_xml()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_xml.md)
 
 ## Examples
 

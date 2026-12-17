@@ -50,19 +50,19 @@ the sequence in the lexicographic order in the database.
 
 ## See also
 
-- [`OEIS_internal_format()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_internal_format.md)
+- [`OEIS_internal_format()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_internal_format.md)
 
 &nbsp;
 
-- [`OEIS_description()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_description.md)
+- [`OEIS_description()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_description.md)
 
 &nbsp;
 
-- [`OEIS_xml()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_xml.md)
+- [`OEIS_xml()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_xml.md)
 
 &nbsp;
 
-- [`OEIS_sequence()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_sequence.md)
+- [`OEIS_sequence()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_sequence.md)
 
 ## Examples
 

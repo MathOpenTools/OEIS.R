@@ -31,19 +31,19 @@ A character vector with OEIS sequence linked cross references `ID`s.
 
 ## See also
 
-- [`OEIS_seqs_adjacent()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_seqs_adjacent.md)
+- [`OEIS_seqs_adjacent()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_seqs_adjacent.md)
 
 &nbsp;
 
-- [`OEIS_crossrefs()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_crossrefs.md)
+- [`OEIS_crossrefs()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_crossrefs.md)
 
 &nbsp;
 
-- [`OEIS_xml()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_xml.md)
+- [`OEIS_xml()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_xml.md)
 
 &nbsp;
 
-- [`OEIS_df()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_df.md)
+- [`OEIS_df()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_df.md)
 
 ## Examples
 

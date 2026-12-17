@@ -31,27 +31,27 @@ there are no links
 
 ## See also
 
-- [`OEIS_description()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_description.md)
+- [`OEIS_description()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_description.md)
 
 &nbsp;
 
-- [`OEIS_author()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_author.md)
+- [`OEIS_author()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_author.md)
 
 &nbsp;
 
-- [`OEIS_internal_format()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_internal_format.md)
+- [`OEIS_internal_format()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_internal_format.md)
 
 &nbsp;
 
-- [`OEIS_formula()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_formula.md)
+- [`OEIS_formula()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_formula.md)
 
 &nbsp;
 
-- [`OEIS_sequence()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_sequence.md)
+- [`OEIS_sequence()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_sequence.md)
 
 &nbsp;
 
-- [`OEIS_xml()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_xml.md)
+- [`OEIS_xml()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_xml.md)
 
 ## Examples
 

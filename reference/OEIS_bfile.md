@@ -38,19 +38,19 @@ A S3 object of the class `OEIS_bfile` with the following structure:
 
 ## See also
 
-- [`OEIS_bfile_url()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_bfile_url.md)
+- [`OEIS_bfile_url()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_bfile_url.md)
 
 &nbsp;
 
-- [`OEIS_sequence()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_sequence.md)
+- [`OEIS_sequence()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_sequence.md)
 
 &nbsp;
 
-- [`OEIS_check()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_check.md)
+- [`OEIS_check()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_check.md)
 
 &nbsp;
 
-- [`OEIS_download_bfile()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_download_bfile.md)
+- [`OEIS_download_bfile()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_download_bfile.md)
 
 ## Examples
 

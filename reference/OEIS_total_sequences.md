@@ -15,7 +15,7 @@ extraction fails or there is no internet connection.
 
 ## See also
 
-- [`OEIS_sequence()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_sequence.md)
+- [`OEIS_sequence()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_sequence.md)
 
 ## Examples
 

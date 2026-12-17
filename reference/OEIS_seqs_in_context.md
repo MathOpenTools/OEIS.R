@@ -31,17 +31,17 @@ A character vector OEIS sequences in context IDs
 
 ## See also
 
-[`OEIS_seqs_adjacent()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_seqs_adjacent.md)
+[`OEIS_seqs_adjacent()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_seqs_adjacent.md)
 
-[`OEIS_crossrefs()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_crossrefs.md)
+[`OEIS_crossrefs()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_crossrefs.md)
 
-[`OEIS_cf()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_cf.md)
+[`OEIS_cf()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_cf.md)
 
-[`OEIS_xml()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_xml.md)
+[`OEIS_xml()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_xml.md)
 
-[`OEIS_df()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_df.md)
+[`OEIS_df()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_df.md)
 
-[`OEIS_ID()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_ID.md)
+[`OEIS_ID()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_ID.md)
 
 ## Examples
 

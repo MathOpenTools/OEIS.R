@@ -24,7 +24,7 @@ OEIS_url(ID, text)
 ## Value
 
 A string with the full sequence url, or the internal format url.
-[`OEIS_check()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_check.md)
+[`OEIS_check()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_check.md)
 
 ## References
 
@@ -32,7 +32,7 @@ A string with the full sequence url, or the internal format url.
 
 ## See also
 
-- [`OEIS_web_url()`](https://enriqueph.github.io/OEIS.R/reference/OEIS_web_url.md)
+- [`OEIS_web_url()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_web_url.md)
 
 ## Examples
 
