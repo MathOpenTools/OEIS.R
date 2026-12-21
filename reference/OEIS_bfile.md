@@ -36,6 +36,12 @@ A S3 object of the class `OEIS_bfile` with the following structure:
   columns: **n** and other named as the sequence `ID` including sequence
   values for **a(n)**.
 
+## Details
+
+The file is read with **readr**, which is much faster than
+[`utils::read.table()`](https://rdrr.io/r/utils/read.table.html) on
+large `bfile`s.
+
 ## See also
 
 - [`OEIS_bfile_url()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_bfile_url.md)

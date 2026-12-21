@@ -55,7 +55,7 @@ OEIS_search_url("Dedekind psi function")
 ``` r
 
 OEIS_total_sequences()
-#> [1] 403040
+#> [1] 403041
 ```
 
 ## Fetching a sequence
@@ -339,13 +339,15 @@ sessionInfo()
 #> loaded via a namespace (and not attached):
 #>  [1] gtable_0.3.6       jsonlite_2.0.0     compiler_4.6.2     selectr_0.8-1     
 #>  [5] xml2_1.6.0         jquerylib_0.1.4    systemfonts_1.3.6  scales_1.4.0      
-#>  [9] textshaping_1.1.0  yaml_2.3.12        fastmap_1.2.0      R6_2.6.1          
-#> [13] labeling_0.4.3     generics_0.1.4     curl_8.3.0         desc_1.4.3        
-#> [17] lubridate_1.9.5    bslib_0.12.0       pillar_1.11.1      RColorBrewer_1.1-3
-#> [21] rlang_1.3.0        cachem_1.1.0       xfun_0.64          fs_2.1.0          
-#> [25] sass_0.5.0         S7_1.0.1           otel_0.3.0         timechange_0.4.0  
-#> [29] cli_3.6.6          withr_3.0.3        pkgdown_2.2.1      magrittr_2.0.5    
-#> [33] digest_0.6.39      rvest_1.1.0        grid_4.6.2         lifecycle_1.0.5   
-#> [37] vctrs_0.7.4        evaluate_1.0.5     glue_1.8.1         farver_2.1.2      
-#> [41] ragg_1.6.0         rmarkdown_2.32     tools_4.6.2        htmltools_0.5.9
+#>  [9] textshaping_1.1.0  yaml_2.3.12        fastmap_1.2.0      readr_2.2.0       
+#> [13] R6_2.6.1           labeling_0.4.3     generics_0.1.4     curl_8.3.0        
+#> [17] tibble_3.3.1       desc_1.4.3         lubridate_1.9.5    tzdb_0.5.0        
+#> [21] pillar_1.11.1      bslib_0.12.0       RColorBrewer_1.1-3 rlang_1.3.0       
+#> [25] cachem_1.1.0       xfun_0.64          fs_2.1.0           sass_0.5.0        
+#> [29] S7_1.0.1           otel_0.3.0         timechange_0.4.0   cli_3.6.6         
+#> [33] withr_3.0.3        pkgdown_2.2.1      magrittr_2.0.5     digest_0.6.39     
+#> [37] rvest_1.1.0        grid_4.6.2         hms_1.1.4          lifecycle_1.0.5   
+#> [41] vctrs_0.7.4        evaluate_1.0.5     glue_1.8.1         farver_2.1.2      
+#> [45] ragg_1.6.0         rmarkdown_2.32     pkgconfig_2.0.3    tools_4.6.2       
+#> [49] htmltools_0.5.9
 ```

@@ -2,6 +2,10 @@
 
 ## OEIS.R (development version)
 
+- [`OEIS_bfile()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_bfile.md)
+  downloads the `bfile` once and reads it with **readr**, about twice as
+  fast on large files; **readr** (\>= 2.0.0) is a new dependency
+  ([\#1](https://github.com/MathOpenTools/OEIS.R/issues/1)).
 - Active again, in the MathOpenTools organization
   (<https://github.com/MathOpenTools/OEIS.R>); it was archived on
   2026-12-12.
