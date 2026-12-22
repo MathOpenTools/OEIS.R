@@ -55,7 +55,7 @@ OEIS_search_url("Dedekind psi function")
 ``` r
 
 OEIS_total_sequences()
-#> [1] 403041
+#> [1] 403086
 ```
 
 ## Fetching a sequence

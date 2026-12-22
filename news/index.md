@@ -28,6 +28,9 @@
   [`OEIS_seqs_adjacent()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_seqs_adjacent.md)
   on an `OEIS_internal` object read the sequence page: they failed with
   “no applicable method” (the internal format has no such lines).
+- The help of
+  [`OEIS_bibtex()`](https://mathopentools.github.io/OEIS.R/reference/OEIS_bibtex.md)
+  links to the current repository of the Mathematica package.
 - Offline tests on saved copies of A000930 and A105805
   (`tests/testthat/fixtures`, CC BY-SA 4.0): coverage from 68 % to 97 %,
   and the tests no longer depend on oeis.org being reachable.
