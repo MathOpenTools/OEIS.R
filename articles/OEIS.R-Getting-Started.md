@@ -55,7 +55,7 @@ OEIS_search_url("Dedekind psi function")
 ``` r
 
 OEIS_total_sequences()
-#> [1] 403086
+#> [1] 403111
 ```
 
 ## Fetching a sequence
@@ -337,7 +337,7 @@ sessionInfo()
 #> [1] ggplot2_4.0.5 knitr_1.52    OEIS.R_0.2.0 
 #> 
 #> loaded via a namespace (and not attached):
-#>  [1] gtable_0.3.6       jsonlite_2.0.0     compiler_4.6.2     selectr_0.8-1     
+#>  [1] gtable_0.3.6       jsonlite_2.1.0     compiler_4.6.2     selectr_0.8-1     
 #>  [5] xml2_1.6.0         jquerylib_0.1.4    systemfonts_1.3.6  scales_1.4.0      
 #>  [9] textshaping_1.1.0  yaml_2.3.12        fastmap_1.2.0      readr_2.2.0       
 #> [13] R6_2.6.1           labeling_0.4.3     generics_0.1.4     curl_8.3.0        
@@ -348,6 +348,6 @@ sessionInfo()
 #> [33] withr_3.0.3        pkgdown_2.2.1      magrittr_2.0.5     digest_0.6.39     
 #> [37] rvest_1.1.0        grid_4.6.2         hms_1.1.4          lifecycle_1.0.5   
 #> [41] vctrs_0.7.4        evaluate_1.0.5     glue_1.8.1         farver_2.1.2      
-#> [45] ragg_1.6.0         rmarkdown_2.32     pkgconfig_2.0.3    tools_4.6.2       
+#> [45] ragg_1.6.0         rmarkdown_2.33     pkgconfig_2.0.3    tools_4.6.2       
 #> [49] htmltools_0.5.9
 ```
