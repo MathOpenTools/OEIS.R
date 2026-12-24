@@ -32,8 +32,11 @@ jobs:
           needs: lint
 
       # Without LINTR_ERROR_ON_LINT the warnings would not fail the job.
+      # testthat is loaded so that lintr knows its functions too.
       - name: Lint
-        run: lintr::lint_package()
+        run: |
+          library(testthat)
+          lintr::lint_package()
         shell: Rscript {0}
         env:
           LINTR_ERROR_ON_LINT: true
