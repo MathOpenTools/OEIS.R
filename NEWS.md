@@ -5,6 +5,8 @@
   files; **readr** (>= 2.0.0) is a new dependency (#1).
 * Active again, in the MathOpenTools organization
   (<https://github.com/MathOpenTools/OEIS.R>); it was archived on 2026-12-12.
+* CI runs `lintr` with the settings of `.lintr`, now with 79 characters per
+  line.
 * REUSE 3.3: an SPDX header (MIT) in every source file, `REUSE.toml`
   for the files that cannot carry one, and `reuse lint` in CI. The old
   file headers that said GPL-3 were wrong: the package has always been

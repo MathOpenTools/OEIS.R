@@ -1,4 +1,5 @@
 linters: linters_with_defaults(
+    line_length_linter = line_length_linter(79),
     # This package's public API has always used OEIS_* / CamelCase-ish names
     # (OEIS_check, OEIS_sequence, ...), matching OEIS's own terminology.
     # Renaming exported functions to snake_case would be a breaking API
