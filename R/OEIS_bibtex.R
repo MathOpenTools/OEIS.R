@@ -29,6 +29,8 @@ author_list <- function(x) {
 }
 
 
+# A URL of the references is longer than the limit and cannot be split.
+# nolint start: line_length_linter.
 #' Getting BibTeX citation from OEIS sequence
 #'
 #' @param x An object of class `OEIS_sequence`
@@ -60,7 +62,8 @@ author_list <- function(x) {
 #' @references
 #' * [BibTeX Format Description](http://www.bibtex.org/Format/)
 #' * [BibTeX AUTOMATIC OEIS CITATIONS](http://psychedelic-geometry.blogspot.com.es/2010/02/bibtex-automatic-oeis-citations.html)
-#' * [Mathematica OEIS Package](https://github.com/MathOpenTools/OEIS-Mathematica)
+#' * [Mathematica OEIS
+#'   Package](https://github.com/MathOpenTools/OEIS-Mathematica)
 #' * [Wikipedia: BibTex](https://en.wikipedia.org/wiki/BibTeX)
 #' * [Referencing a Particular
 #'   Sequence](https://oeis.org/wiki/Welcome#reference)
@@ -78,6 +81,7 @@ author_list <- function(x) {
 OEIS_bibtex <- function(x) {
   UseMethod("OEIS_bibtex")
 }
+# nolint end
 
 #' @method OEIS_bibtex OEIS_sequence
 #' @export

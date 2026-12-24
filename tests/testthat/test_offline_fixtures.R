@@ -89,23 +89,27 @@ test_that("OEIS_internal accessors read the text format", {
 })
 
 test_that("OEIS_total_sequences reads the count or warns", {
-  local_mocked_bindings(OEIS_web_url = function(license = FALSE)
-    fixture("home.html"))
+  local_mocked_bindings(OEIS_web_url = function(license = FALSE) {
+    fixture("home.html")
+  })
   expect_equal(OEIS_total_sequences(), 391234L)
-  local_mocked_bindings(OEIS_web_url = function(license = FALSE)
-    fixture("home-sin-total.html"))
+  local_mocked_bindings(OEIS_web_url = function(license = FALSE) {
+    fixture("home-sin-total.html")
+  })
   expect_warning(n <- OEIS_total_sequences(), "Could not find")
   expect_identical(n, NA_integer_)
-  local_mocked_bindings(OEIS_web_url = function(license = FALSE)
-    fixture("no-existe.html"))
+  local_mocked_bindings(OEIS_web_url = function(license = FALSE) {
+    fixture("no-existe.html")
+  })
   expect_warning(n <- OEIS_total_sequences(), "Unable to connect")
   expect_identical(n, NA_integer_)
 })
 
 test_that("OEIS_bfile reads a bfile with readr, keeping big terms exact", {
   path <- test_path("fixtures", "b999999.txt")
-  local_mocked_bindings(OEIS_bfile_url = function(ID, URL = FALSE)
-    if (URL) path else "b999999.txt")
+  local_mocked_bindings(OEIS_bfile_url = function(ID, URL = FALSE) {
+    if (URL) path else "b999999.txt"
+  })
   bf <- OEIS_bfile(OEIS_ID("A999999"))
   expect_s3_class(bf, "OEIS_bfile")
   expect_s3_class(bf$data, "data.frame")
