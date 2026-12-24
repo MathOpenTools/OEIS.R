@@ -38,6 +38,7 @@
 <ul><li>
 <code><a href="../reference/OEIS_bfile.html">OEIS_bfile()</a></code> downloads the <code>bfile</code> once and reads it with <strong>readr</strong>, about twice as fast on large files; <strong>readr</strong> (&gt;= 2.0.0) is a new dependency (<a href="https://github.com/MathOpenTools/OEIS.R/issues/1" class="external-link">#1</a>).</li>
 <li>Active again, in the MathOpenTools organization (<a href="https://github.com/MathOpenTools/OEIS.R" class="external-link uri">https://github.com/MathOpenTools/OEIS.R</a>); it was archived on 2026-12-12.</li>
+<li>CI runs <code>lintr</code> with the settings of <code>.lintr</code>, now with 79 characters per line.</li>
 <li>REUSE 3.3: an SPDX header (MIT) in every source file, <code>REUSE.toml</code> for the files that cannot carry one, and <code>reuse lint</code> in CI. The old file headers that said GPL-3 were wrong: the package has always been MIT, as <code>DESCRIPTION</code> says.</li>
 <li>
 <code><a href="../reference/OEIS_comments.html">OEIS_comments()</a></code>, <code><a href="../reference/OEIS_example.html">OEIS_example()</a></code>, <code><a href="../reference/OEIS_formula.html">OEIS_formula()</a></code>, <code><a href="../reference/OEIS_links.html">OEIS_links()</a></code> and <code><a href="../reference/OEIS_mathematica.html">OEIS_mathematica()</a></code> on an <code>OEIS_xml</code> page no longer fail with “incorrect number of dimensions” when the section has a single line (<code><a href="../reference/OEIS_links.html">OEIS_links()</a></code> failed always).</li>

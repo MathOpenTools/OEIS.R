@@ -41,8 +41,8 @@ fields:
 
 ## Note
 
-Fields tags are separated by commas. The last tag finishes with a comma
-, although is not necessarily. The tag's name is not case-sensitive but
+Fields tags are separated by commas. The last tag finishes with a comma,
+although is not necessarily. The tag's name is not case-sensitive but
 caps are used.
 
 For more help on `bibentry` class, see:
