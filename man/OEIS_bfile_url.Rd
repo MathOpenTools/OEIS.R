@@ -20,8 +20,8 @@ file name
 }
 \description{
 A \strong{bfile} is a text formatted file that provides many more terms of a
-sequence than the typical fifty to eighty terms that can be shown in the main
-sequence entry.
+sequence than the typical fifty to eighty terms that can be shown in the
+main sequence entry.
 }
 \examples{
 id <- "A000056"

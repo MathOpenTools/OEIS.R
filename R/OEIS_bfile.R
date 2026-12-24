@@ -6,8 +6,8 @@
 #' S3 class constructor for `bfile` data.
 #'
 #' A `bfile` is a text formatted file that provides many more terms of a
-#' sequence than the typical fifty to eighty terms that can be shown in the main
-#' sequence entry.
+#' sequence than the typical fifty to eighty terms that can be shown in the
+#' main sequence entry.
 #' @param ID A character string or an object of the class `OEIS_ID`
 #'
 #' @details The file is read with **readr**, which is much faster than

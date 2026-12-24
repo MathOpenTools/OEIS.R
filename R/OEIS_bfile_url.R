@@ -6,8 +6,8 @@
 #' Get sequence data url in `bfile` format.
 #'
 #' A **bfile** is a text formatted file that provides many more terms of a
-#' sequence than the typical fifty to eighty terms that can be shown in the main
-#' sequence entry.
+#' sequence than the typical fifty to eighty terms that can be shown in the
+#' main sequence entry.
 #'
 #' @inheritParams OEIS_check
 #' @param URL A logical that selects if the output is the complete url, or just

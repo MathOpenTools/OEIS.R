@@ -43,7 +43,7 @@ test_that("OEIS_xml accessors read a full entry (A000930)", {
   expect_equal(head(OEIS_terms(x), 6), c("1", "1", "1", "2", "3", "4"))
 })
 
-test_that("OEIS_xml accessors handle one-line and missing sections (A105805)", {
+test_that("OEIS_xml accessors handle one-line or missing sections (A105805)", {
   x <- xml_of("A105805")
   expect_equal(OEIS_author(x), "Wolfdieter Lang")
   expect_equal(OEIS_date(x), as.Date("2005-04-28"))

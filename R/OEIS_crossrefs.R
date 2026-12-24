@@ -68,7 +68,7 @@ OEIS_cf.OEIS_sequence <- function(x) {
   x$crossrefs$cf
 }
 
-#-------------------------------------------------------------------------------
+#------------------------------------------------------------------------------
 #  OEIS_seqs_in_context
 #' OEIS Sequences in context from from XML document
 #'
@@ -136,7 +136,7 @@ OEIS_seqs_in_context.OEIS_sequence <- function(x) {
   x$crossrefs$seqs_in_context
 }
 
-#-------------------------------------------------------------------------------
+#------------------------------------------------------------------------------
 #  OEIS_seqs_adjacent
 #' OEIS Adjacent sequences from XML document
 #'
@@ -202,7 +202,7 @@ OEIS_seqs_adjacent.OEIS_sequence <- function(x) {
   x$crossrefs$seqs_adjacent
 }
 
-#-------------------------------------------------------------------------------
+#------------------------------------------------------------------------------
 #  OEIS_crossrefs
 #' OEIS Cross references
 #'

@@ -64,7 +64,7 @@ test_that("OEIS_offset.OEIS_sequence returns the stored offset", {
   expect_equal(OEIS_offset(fake_seq), fake_seq$offset)
 })
 
-test_that("OEIS_comments.OEIS_sequence returns the comments, not the example", {
+test_that("OEIS_comments.OEIS_sequence returns comments, not the example", {
   expect_equal(OEIS_comments(fake_seq), fake_seq$comments)
   expect_false(identical(OEIS_comments(fake_seq), fake_seq$example))
 })

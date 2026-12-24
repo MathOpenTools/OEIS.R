@@ -26,8 +26,8 @@ values for \strong{a(n)}.
 }
 \description{
 A \code{bfile} is a text formatted file that provides many more terms of a
-sequence than the typical fifty to eighty terms that can be shown in the main
-sequence entry.
+sequence than the typical fifty to eighty terms that can be shown in the
+main sequence entry.
 }
 \details{
 The file is read with \strong{readr}, which is much faster than

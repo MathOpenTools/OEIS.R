@@ -10,8 +10,8 @@
 #' M-number, such as `M1459`, which is the number they carried in "The
 #' Encyclopedia of Integer Sequences" by N.J.A. Sloane and S. Plouffe, Academic
 #' Press, San Diego, CA, 1995. 'Some older sequences also have a 4-digit
-#' N-number, such as N0577, which is the number they carried in the "Handbook of
-#' Integer Sequences", by N. J. A. Sloane, Academic Press, NY, 1973
+#' N-number, such as N0577, which is the number they carried in the "Handbook
+#' of Integer Sequences", by N. J. A. Sloane, Academic Press, NY, 1973
 #'
 #' @inheritParams OEIS_description
 #'

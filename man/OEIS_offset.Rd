@@ -32,9 +32,9 @@ the terms are 0 or +-1
 In the internal format for a sequence the offset line (the \%O line)
 contains two numbers. The first is the offset as just defined. The second
 gives the position of first entry greater than or equal to 2 in magnitude
-in the sequence (or 1 if no such entry exists), starting counting at 1. The
-second offset is used to determine the position of the sequence in the
-lexicographic order in the database.
+in the sequence (or 1 if no such entry exists), starting counting at 1.
+The second offset is used to determine the position of the sequence in
+the lexicographic order in the database.
 }
 \examples{
 \dontrun{
