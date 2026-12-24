@@ -55,7 +55,7 @@ OEIS_search_url("Dedekind psi function")
 ``` r
 
 OEIS_total_sequences()
-#> [1] 403111
+#> [1] 403118
 ```
 
 ## Fetching a sequence
@@ -334,7 +334,7 @@ sessionInfo()
 #> [1] stats     graphics  grDevices utils     datasets  methods   base     
 #> 
 #> other attached packages:
-#> [1] ggplot2_4.0.5 knitr_1.52    OEIS.R_0.2.0 
+#> [1] ggplot2_4.0.5 knitr_1.53    OEIS.R_0.2.0 
 #> 
 #> loaded via a namespace (and not attached):
 #>  [1] gtable_0.3.6       jsonlite_2.1.0     compiler_4.6.2     selectr_0.8-1     
