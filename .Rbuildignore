@@ -24,3 +24,4 @@
 ^_revisar$
 ^Makefile$
 ^project\.mk$
+^\.lint-ignore$

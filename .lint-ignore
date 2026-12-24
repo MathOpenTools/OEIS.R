@@ -1,0 +1,6 @@
+# SPDX-License-Identifier: MIT
+# Organization: MathOpenTools
+# Copyright (c) 2026 Enrique Pérez Herrero
+# Files that the common checks of `make lint` skip (git pathspecs).
+# Pages saved for the offline tests, kept as they came from the OEIS
+tests/testthat/fixtures/*.html
