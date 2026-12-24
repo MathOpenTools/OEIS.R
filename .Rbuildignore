@@ -22,3 +22,5 @@
 ^PROYECTO\.md$
 ^TODO\.md$
 ^_revisar$
+^Makefile$
+^project\.mk$
