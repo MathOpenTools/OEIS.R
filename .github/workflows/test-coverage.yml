@@ -46,8 +46,9 @@ jobs:
           CODECOV_TOKEN: ${{ secrets.CODECOV_TOKEN }}
         run: |
           Rscript -e "library(covr)" \
-                  -e "coverage <- package_coverage(quiet = FALSE)" \
-                  -e "codecov(coverage = coverage, quiet = FALSE, token = Sys.getenv('CODECOV_TOKEN'))"
+                  -e "cov <- package_coverage(quiet = FALSE)" \
+                  -e "token <- Sys.getenv('CODECOV_TOKEN')" \
+                  -e "codecov(coverage = cov, quiet = FALSE, token = token)"
 
       # Opcional: usar codecov-action (más estable y con mejor logging)
       # - name: Upload to Codecov

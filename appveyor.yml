@@ -8,7 +8,9 @@
 init:
   ps: |
         $ErrorActionPreference = "Stop"
-        Invoke-WebRequest http://raw.github.com/krlmlr/r-appveyor/master/scripts/appveyor-tool.ps1 -OutFile "..\appveyor-tool.ps1"
+        $url = "http://raw.github.com/krlmlr/r-appveyor/master/scripts/"
+        $out = "..\appveyor-tool.ps1"
+        Invoke-WebRequest "${url}appveyor-tool.ps1" -OutFile $out
         Import-Module '..\appveyor-tool.ps1'
 
 install:
