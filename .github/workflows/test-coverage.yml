@@ -52,7 +52,7 @@ jobs:
 
       # Opcional: usar codecov-action (más estable y con mejor logging)
       # - name: Upload to Codecov
-      #   uses: codecov/codecov-action@v4
+      #   uses: codecov/codecov-action@v7
       #   with:
       #     token: ${{ secrets.CODECOV_TOKEN }}
       #     fail_ci_if_error: true
